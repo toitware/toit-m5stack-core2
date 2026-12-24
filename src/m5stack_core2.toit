@@ -468,7 +468,8 @@ class Power:
     led --on
     peripherals --on
     backlight --on
-    battery_internal_charging --target_mv=4200 --ma=1320
+    // The battery of the Core2 has 390mAh or 500mAh, depending on the version.
+    battery_internal_charging --target_mv=4200 --ma=100
     gpio_4 --nmos_open_drain_output
     pek_parameter
       --boot_time_ms=512
